@@ -1,0 +1,12 @@
+Hi IT Team,
+
+During our access review, we found that some former employees still have active accounts.
+
+The most urgent issue is Aarti Deshpande. Her employment ended on 14 November 2026, but her account was used after she left.
+
+Please investigate immediately, disable her accounts and preserve the login records.
+
+Please also review the other findings in findings.csv.
+
+Thank you,
+Access Review Team

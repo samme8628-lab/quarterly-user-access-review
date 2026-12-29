@@ -1,0 +1,30 @@
+finding_id,finding_type,rule_ref,system,account,person_id,evidence,severity,action
+F-001,LEAVER_ENABLED,AR-1,directory,aarti.deshpande,GCL-0181,Employee left on 14-Nov-2026 but directory account is still enabled,High,Disable the account within 1 working day
+F-002,LEAVER_ENABLED,AR-1,directory,harshad.shaikh,GCL-0182,Employee left but directory account is still enabled,High,Disable the account within 1 working day
+F-003,POST_EXIT_ACTIVITY,AR-2,directory,aarti.deshpande,GCL-0181,Employee exited on 14-Nov-2026 but directory logon occurred on 21-Nov-2026 at 22:11 IST,Critical,Escalate to security lead today; disable all accounts and preserve logs
+F-004,POST_EXIT_ACTIVITY,AR-2,vpn,aarti.deshpande,GCL-0181,VPN session started on 15-Nov-2026 at 00:35 IST after the employee's exit on 14-Nov-2026; another session occurred on 21-Nov-2026 at 22:10 IST,Critical,Escalate to security lead today; disable all accounts and preserve logs
+F-005,LEAVER_ENABLED,AR-1,booking_console,ashwini.ghorpade@ghatpath.example,GCL-0138,Employee left on 31-Oct-2026 but booking account is still Active,High,Disable the account within 1 working day
+F-006,LEAVER_ENABLED,AR-1,booking_console,nikhil.ghorpade@ghatpath.example,GCL-0028,Employee left on 14-Aug-2026 but booking account is still Active,High,Disable the account within 1 working day
+F-007,LEAVER_ENABLED,AR-1,booking_console,pallavi.hiremath@ghatpath.example,GCL-0049,Employee left on 30-Oct-2026 but booking account is Locked; Locked counts as enabled under policy,High,Disable the account within 1 working day
+F-008,CONTRACTOR_EXPIRED,AR-3,booking_console,ext.seema.pujari@ghatpath.example,CTR-04,Contractor access ended on 31-Oct-2026 but booking account is still Active,High,Disable the account within 1 working day and notify the sponsor
+F-009,LEAVER_ENABLED,AR-1,vpn,madhuri.gavade,GCL-0037,Employee left on 30-Sep-2026 but VPN account is still enabled,High,Disable the account within 1 working day
+F-010,CONTRACTOR_EXPIRED,AR-3,vpn,ext.kailas.sawant,CTR-12,Contractor access ended on 15-Nov-2026 but VPN account is still enabled,High,Disable the account within 1 working day and notify the sponsor
+F-011,LEAVER_ENABLED,AR-1,finance,GCL0182,GCL-0182,Employee left but finance account is still active,High,Disable the account within 1 working day
+F-012,EXCESS_ROLE,AR-4,booking_console,ajay.chavan@ghatpath.example,GCL-0086,Marketing Executive has user_admin role which is not permitted by the role matrix,Medium,Remove the extra role within 5 working days
+F-013,EXCESS_ROLE,AR-4,booking_console,kedar.chougule@ghatpath.example,GCL-0036,Route Planner has agent and refund_approver roles which are not permitted,Medium,Remove the extra roles within 5 working days
+F-014,EXCESS_ROLE,AR-4,booking_console,ashwini.jagtap@ghatpath.example,GCL-0116,Call Centre Team Lead has an extra refund_initiator role,Medium,Remove the extra role within 5 working days
+F-015,SOD_CONFLICT,SOD-3,booking_console,ashwini.jagtap@ghatpath.example,GCL-0116,The same person has refund_initiator and refund_approver roles,High,Remove one role or obtain a signed exception with compensating control
+F-016,EXCESS_ROLE,AR-4,booking_console,manisha.mane@ghatpath.example,GCL-0198,Booking Agent has an extra refund_approver role,Medium,Remove the extra role within 5 working days
+F-017,SOD_CONFLICT,SOD-3,booking_console,manisha.mane@ghatpath.example,GCL-0198,The same person has refund_initiator and refund_approver roles,High,Remove one role or obtain a signed exception with compensating control
+F-018,EXCESS_ROLE,AR-4,finance,GCL0084,GCL-0084,Accounts Executive has an unapproved admin role,Medium,Remove the extra role within 5 working days
+F-019,SOD_CONFLICT,SOD-1,finance,GCL0093,GCL-0093,The same person has payment_creator and payment_approver roles,High,Remove one role or obtain a signed exception with compensating control
+F-020,SOD_CONFLICT,SOD-2,finance,GCL0013,GCL-0013,The same person has vendor_master and payment_approver roles,High,Remove one role or obtain a signed exception with compensating control
+F-021,SOD_CONFLICT,SOD-4,booking_console+finance,Aarti.bhosale@ghatpath.example; GCL0053,GCL-0053,The person has refund_approver in booking and payment_creator in finance,High,Remove one role or obtain a signed exception with compensating control
+F-022,DORMANT,AR-5,finance,GCL0102,GCL-0102,No finance login activity since 30-Jun-2026 which is before the 90-day review window,Low,Ask the manager to confirm the account is still needed and disable if no reply in 10 working days
+F-023,DORMANT,AR-5,booking_console,aarti.chavan@ghatpath.example,GCL-0176,Last booking login was 29-Jul-2026 before the 90-day review window,Low,Ask the manager to confirm the account is still needed and disable if no reply in 10 working days
+F-024,DORMANT,AR-5,booking_console,smita.kore@ghatpath.example,GCL-0043,Last booking login was 11-Aug-2026 before the 90-day review window,Low,Ask the manager to confirm the account is still needed and disable if no reply in 10 working days
+F-025,UNMATCHED_ACCOUNT,AR-6,finance,GCL0999,,Enabled named finance account has no matching employee record in HR,High,Disable within 1 working day unless the owner is found and recorded
+F-026,UNMATCHED_ACCOUNT,AR-6,booking_console,training01@ghatpath.example,,Enabled staff account has no matching person in HR,High,Disable within 1 working day unless the owner is found and recorded
+F-027,UNREGISTERED_SERVICE,AR-7,booking_console,relief.counter@ghatpath.example,,Enabled shared booking account is missing from the service accounts register,Medium,Register the account with an owner within 5 working days or disable it
+F-028,UNREGISTERED_SERVICE,AR-7,finance,ACCTSHARED,,Shared finance login is prohibited even if registered,Medium,Replace the shared login with named accounts
+F-029,EXCESS_ROLE,AR-4,vpn,ajay.chavan,GCL-0086,Marketing Executive has admin VPN group but role matrix permits only staff,Medium,Remove the extra admin group within 5 working days
